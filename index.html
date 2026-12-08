@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MICGD Research: herramienta documental del equipo A1-6 de la Universidad de Granada.">
+  <title>MICGD Research | Observatorio documental</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="dashboard">
+        <span class="brand-mark">M<span>·</span></span>
+        <span><strong>MICGD</strong><small>RESEARCH PLATFORM</small></span>
+      </a>
+      <div class="side-label">ESPACIO DE INVESTIGACIÓN</div>
+      <nav class="side-nav" aria-label="Navegación principal">
+        <button class="nav-link active" data-page="dashboard"><span class="nav-icon">⌂</span> Panel de control</button>
+        <button class="nav-link" data-page="library"><span class="nav-icon">▤</span> Biblioteca documental <span class="nav-count" id="nav-count">20</span></button>
+        <button class="nav-link" data-page="advanced"><span class="nav-icon">⌕</span> Búsqueda avanzada</button>
+        <button class="nav-link" data-page="analytics"><span class="nav-icon">▥</span> Análisis y estadísticas</button>
+        <button class="nav-link" data-page="methodology"><span class="nav-icon">◎</span> Metodología</button>
+        <button class="nav-link" data-page="data"><span class="nav-icon">⇅</span> Importar / exportar</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="project-chip"><span class="status-dot"></span><div><strong>Proyecto A1-6</strong><small>Curso 2026–2027</small></div></div>
+        <div class="side-foot">FACULTAD DE COMUNICACIÓN<br>Y DOCUMENTACIÓN · UGR</div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Abrir menú">☰</button>
+        <div class="breadcrumb"><span>MICGD Research</span><b>/</b><strong id="crumb">Panel de control</strong></div>
+        <div class="top-actions">
+          <span class="local-pill"><i></i> Modo local</span>
+          <button class="avatar" title="Equipo A1-6">A1</button>
+        </div>
+      </header>
+
+      <section class="page active" id="page-dashboard">
+        <div class="welcome-row">
+          <div><div class="eyebrow">UNIVERSIDAD DE GRANADA · PROYECTO A1-6</div><h1>Observatorio documental</h1>
+          <p class="lead">Un espacio de investigación sobre inteligencia artificial, algoritmos y desinformación electoral.</p></div>
+          <div class="date-block"><span>CURSO ACADÉMICO</span><strong>2026—27</strong></div>
+        </div>
+        <div class="question-banner">
+          <div class="question-symbol">?</div><div><span>PREGUNTA DE INVESTIGACIÓN</span><p>¿Cómo se relaciona la exposición a contenidos políticos generados o manipulados mediante inteligencia artificial en redes sociales durante la campaña electoral del 29N con la percepción de credibilidad de los votantes?</p></div>
+        </div>
+        <div class="stats-grid">
+          <article class="stat-card"><div class="stat-top"><span>FUENTES REGISTRADAS</span><span class="stat-icon blue">▤</span></div><strong id="stat-total">20</strong><small>Documentos en el catálogo local</small></article>
+          <article class="stat-card"><div class="stat-top"><span>TIPOLOGÍAS</span><span class="stat-icon violet">▦</span></div><strong id="stat-types">6</strong><small>Clases documentales diferentes</small></article>
+          <article class="stat-card"><div class="stat-top"><span>FUENTES VERIFICADAS</span><span class="stat-icon green">✓</span></div><strong id="stat-verified">0</strong><small>Estado según los registros actuales</small></article>
+          <article class="stat-card"><div class="stat-top"><span>PENDIENTES DE REVISIÓN</span><span class="stat-icon amber">◷</span></div><strong id="stat-pending">0</strong><small>Requieren comprobación adicional</small></article>
+        </div>
+        <div class="dashboard-grid">
+          <section class="panel recent-panel">
+            <div class="panel-heading"><div><span class="eyebrow">CATÁLOGO</span><h2>Fuentes incorporadas</h2></div><button class="text-button" data-page="library">Ver biblioteca <span>→</span></button></div>
+            <div id="recent-list" class="recent-list"></div>
+          </section>
+          <section class="panel quick-panel">
+            <div class="panel-heading"><div><span class="eyebrow">ACCESO RÁPIDO</span><h2>Explorar herramienta</h2></div></div>
+            <button class="quick-link" data-page="advanced"><span class="quick-icon">⌕</span><span><b>Buscar documentos</b><small>Localiza fuentes por autor, título o tema</small></span><i>→</i></button>
+            <button class="quick-link" data-page="analytics"><span class="quick-icon">▥</span><span><b>Consultar estadísticas</b><small>Explora la composición del catálogo</small></span><i>→</i></button>
+            <button class="quick-link" data-page="data"><span class="quick-icon">⇅</span><span><b>Gestionar datos</b><small>Importa y exporta registros</small></span><i>→</i></button>
+            <div class="integrity-note"><span>i</span><p><b>Transparencia documental</b><br>Los estados de verificación reproducen la información recibida y no sustituyen la comprobación independiente de cada publicación.</p></div>
+          </section>
+        </div>
+        <div class="footnote"><span>MICGD RESEARCH</span><span>Herramienta académica de gestión documental · Versión local 1.0</span></div>
+      </section>
+
+      <section class="page" id="page-library">
+        <div class="page-heading"><div><div class="eyebrow">REPOSITORIO DEL PROYECTO</div><h1>Biblioteca documental</h1><p>Consulta, filtra y administra las fuentes incorporadas a la investigación.</p></div><button class="primary-btn" id="add-source-btn">＋ Añadir fuente</button></div>
+        <div class="toolbar">
+          <div class="searchbox"><span>⌕</span><input id="library-search" placeholder="Buscar por título, autor, palabra clave..." autocomplete="off"></div>
+          <select id="type-filter"><option value="">Todos los tipos</option></select>
+          <select id="status-filter"><option value="">Todos los estados</option><option>Verificado</option><option>Pendiente de comprobación</option><option>Requiere revisión</option></select>
+          <button class="outline-btn" id="clear-filters">Limpiar</button>
+        </div>
+        <div class="results-line"><span id="results-count">20 documentos</span><span>Ordenados por número de registro <select id="sort-select" class="sort-select"><option value="asc">Ascendente</option><option value="desc">Descendente</option><option value="year">Año más reciente</option></select></span></div>
+        <div class="table-wrap"><table class="source-table"><thead><tr><th>DOCUMENTO</th><th>TIPOLOGÍA</th><th>AÑO</th><th>ESTADO</th><th></th></tr></thead><tbody id="source-table-body"></tbody></table></div>
+        <div class="empty-state hidden" id="empty-library">No se han encontrado documentos con esos filtros.</div>
+      </section>
+
+      <section class="page" id="page-advanced">
+        <div class="page-heading"><div><div class="eyebrow">LOCALIZACIÓN DOCUMENTAL</div><h1>Búsqueda avanzada</h1><p>Combina campos para encontrar documentos relevantes para el objeto de estudio.</p></div></div>
+        <div class="panel advanced-panel">
+          <div class="advanced-search-main"><label for="advanced-query">Términos de búsqueda</label><div class="searchbox large"><span>⌕</span><input id="advanced-query" placeholder="Ej. deepfakes, credibilidad, elecciones, algoritmos..."><button id="advanced-submit">Buscar</button></div><small>La búsqueda consulta los metadatos y descripciones almacenados en esta biblioteca local.</small></div>
+          <div class="filter-grid">
+            <label>Autoría<input id="adv-author" placeholder="Nombre o apellido"></label>
+            <label>Año desde<input id="adv-from" type="number" min="1900" max="2100" placeholder="2020"></label>
+            <label>Año hasta<input id="adv-to" type="number" min="1900" max="2100" placeholder="2026"></label>
+            <label>Tipo de documento<select id="adv-type"><option value="">Cualquier tipología</option></select></label>
+            <label>Temática<select id="adv-topic"><option value="">Cualquier temática</option></select></label>
+            <label>Estado de verificación<select id="adv-status"><option value="">Cualquier estado</option><option>Verificado</option><option>Pendiente de comprobación</option><option>Requiere revisión</option></select></label>
+          </div>
+          <div class="advanced-actions"><button class="primary-btn" id="run-advanced">Aplicar búsqueda</button><button class="outline-btn" id="reset-advanced">Restablecer</button></div>
+        </div>
+        <div class="results-line"><strong id="advanced-count">Resultados de búsqueda</strong><span>Coincidencias en el catálogo local</span></div>
+        <div id="advanced-results" class="card-results"></div>
+      </section>
+
+      <section class="page" id="page-analytics">
+        <div class="page-heading"><div><div class="eyebrow">LECTURA DEL REPOSITORIO</div><h1>Análisis y estadísticas</h1><p>Indicadores descriptivos de los documentos registrados en la herramienta.</p></div><span class="local-pill">Datos locales actualizados</span></div>
+        <div class="stats-grid analytics-stats">
+          <article class="stat-card"><div class="stat-top"><span>DOCUMENTOS</span><span class="stat-icon blue">▤</span></div><strong id="an-total">20</strong><small>Total de registros</small></article>
+          <article class="stat-card"><div class="stat-top"><span>PERIODO</span><span class="stat-icon violet">◷</span></div><strong id="an-period">2018–26</strong><small>Rango de publicación conocido</small></article>
+          <article class="stat-card"><div class="stat-top"><span>TIPOS</span><span class="stat-icon green">▦</span></div><strong id="an-types">0</strong><small>Tipologías documentales</small></article>
+        </div>
+        <div class="charts-grid">
+          <div class="panel chart-panel"><div class="panel-heading"><div><span class="eyebrow">CLASIFICACIÓN</span><h2>Fuentes por tipología</h2></div></div><div id="type-chart" class="bar-chart"></div></div>
+          <div class="panel chart-panel"><div class="panel-heading"><div><span class="eyebrow">CRONOLOGÍA</span><h2>Documentos por año</h2></div></div><div id="year-chart" class="bar-chart"></div></div>
+          <div class="panel chart-panel"><div class="panel-heading"><div><span class="eyebrow">CONTROL DOCUMENTAL</span><h2>Estado de verificación</h2></div></div><div id="status-chart" class="status-breakdown"></div></div>
+          <div class="panel chart-panel"><div class="panel-heading"><div><span class="eyebrow">CONTRIBUCIONES</span><h2>Fuentes por integrante</h2></div></div><div id="author-chart" class="bar-chart"></div></div>
+        </div>
+        <p class="method-note">Las gráficas describen exclusivamente los metadatos del catálogo cargado. No representan resultados empíricos sobre el efecto de los deepfakes ni sobre la percepción de los votantes.</p>
+      </section>
+
+      <section class="page" id="page-methodology">
+        <div class="page-heading"><div><div class="eyebrow">CRITERIOS Y PROCEDIMIENTO</div><h1>Metodología documental</h1><p>Descripción de la arquitectura, los campos y las reglas de uso de la herramienta.</p></div></div>
+        <div class="method-layout">
+          <div class="panel method-main">
+            <span class="eyebrow">OBJETIVO DE LA HERRAMIENTA</span><h2>Organizar la evidencia antes de interpretarla</h2>
+            <p>MICGD Research es un sistema local de gestión documental concebido para el proyecto A1-6 de la asignatura Métodos de Investigación en Comunicación y Gestión de la Documentación. Su función es reunir en un catálogo común las fuentes localizadas por el equipo, facilitar su consulta y hacer visible el estado de revisión de cada registro.</p>
+            <h3>Flujo de trabajo</h3>
+            <ol class="workflow"><li><b>Localización</b><span>Búsqueda de documentos en bases de datos académicas, repositorios y publicaciones especializadas.</span></li><li><b>Registro</b><span>Incorporación de título, autoría, fecha, procedencia, tipología y relación con el proyecto.</span></li><li><b>Evaluación</b><span>Revisión de los doce criterios documentales y anotación de incidencias.</span></li><li><b>Contraste</b><span>Comprobación de los metadatos, la publicación original y las condiciones de uso.</span></li><li><b>Actualización</b><span>Corrección, exportación y conservación de una copia de los registros.</span></li></ol>
+            <h3>Alcance y limitaciones</h3><p>La aplicación funciona localmente en el navegador. No consulta automáticamente Scopus, Dialnet, Google Académico ni otras bases externas. Los enlaces permiten abrir las páginas de procedencia cuando existe conexión a internet. Los registros iniciales proceden del material facilitado para el proyecto y deben seguir sometiéndose a comprobación.</p>
+          </div>
+          <div class="panel criteria-panel"><span class="eyebrow">MATRIZ DE EVALUACIÓN</span><h2>Doce criterios documentales</h2><p>Campos disponibles para evaluar cada fuente. La aplicación no asigna puntuaciones automáticamente.</p><div id="criteria-list" class="criteria-list"></div></div>
+        </div>
+        <div class="panel policy-panel"><span class="eyebrow">USO RESPONSABLE DE IA</span><h2>Registro y supervisión humana</h2><p>Las herramientas de inteligencia artificial pueden apoyar la orientación de búsquedas, la identificación preliminar de palabras clave y la organización de registros. No sustituyen la consulta de las publicaciones originales ni la evaluación documental. La selección de fuentes, la comprobación de datos y la decisión de incorporar o descartar documentos corresponden al equipo investigador.</p></div>
+      </section>
+
+      <section class="page" id="page-data">
+        <div class="page-heading"><div><div class="eyebrow">GESTIÓN DE LA BASE DOCUMENTAL</div><h1>Importar y exportar</h1><p>Conserva una copia de seguridad e intercambia el catálogo mediante formatos abiertos.</p></div></div>
+        <div class="data-grid">
+          <div class="panel data-card"><div class="data-icon">↓</div><h2>Exportar registros</h2><p>Descarga el catálogo actual. El CSV facilita su apertura en hojas de cálculo; el JSON conserva todos los campos y la estructura de evaluación.</p><button class="primary-btn" id="export-csv">Descargar CSV</button><button class="outline-btn full" id="export-json">Descargar copia JSON</button></div>
+          <div class="panel data-card"><div class="data-icon">↑</div><h2>Importar registros</h2><p>Importa un archivo CSV con columnas compatibles o una copia JSON generada por esta herramienta. La importación CSV añade registros; el JSON permite restaurar el catálogo completo.</p><label class="file-drop" for="import-file"><span>＋</span><b>Seleccionar archivo</b><small>CSV o JSON · desde tu ordenador</small></label><input id="import-file" type="file" accept=".csv,.json,application/json,text/csv" hidden><div id="import-feedback" class="feedback" aria-live="polite"></div></div>
+          <div class="panel data-card data-wide"><div class="data-icon">⌁</div><h2>Almacenamiento y copias de seguridad</h2><p>Los cambios se guardan en el almacenamiento local del navegador mediante localStorage. Esto significa que permanecen en el mismo navegador y dispositivo, pero no se sincronizan automáticamente con otros integrantes ni se envían a un servidor.</p><div class="storage-row"><span><i class="status-dot"></i> Almacenamiento del navegador</span><b id="storage-status">Activo</b></div><button class="danger-btn" id="reset-data">Restaurar catálogo inicial</button><small class="warning-copy">Esta acción sustituye los cambios locales por los registros incluidos en el paquete. Exporta una copia antes si deseas conservarlos.</small></div>
+        </div>
+      </section>
+      <footer class="global-footer">MICGD RESEARCH <span>·</span> UNIVERSIDAD DE GRANADA <span>·</span> EQUIPO A1-6 <span class="footer-right">Versión 1.0 · Aplicación local</span></footer>
+    </main>
+  </div>
+
+  <div class="modal-backdrop hidden" id="detail-modal"><div class="modal detail-modal" role="dialog" aria-modal="true" aria-labelledby="detail-title"><div class="modal-head"><div><span class="eyebrow" id="detail-kicker">FICHA DOCUMENTAL</span><h2 id="detail-title">Detalle de fuente</h2></div><button class="icon-btn" data-close aria-label="Cerrar">×</button></div><div id="detail-content"></div></div></div>
+  <div class="modal-backdrop hidden" id="edit-modal"><div class="modal edit-modal" role="dialog" aria-modal="true" aria-labelledby="edit-title"><div class="modal-head"><div><span class="eyebrow">GESTIÓN DEL CATÁLOGO</span><h2 id="edit-title">Añadir fuente</h2></div><button class="icon-btn" data-close aria-label="Cerrar">×</button></div><form id="source-form"><input type="hidden" id="edit-id"><div class="form-grid"><label class="span-2">Título *<input id="f-title" required></label><label class="span-2">Autoría<input id="f-authors"></label><label>Año<input id="f-year" type="number" min="1900" max="2100"></label><label>Tipo de documento<input id="f-type" list="types-list"><datalist id="types-list"></datalist></label><label class="span-2">URL o DOI<input id="f-url" type="url" placeholder="https://..."></label><label>Estado de verificación<select id="f-status"><option>Verificado</option><option>Pendiente de comprobación</option><option>Requiere revisión</option></select></label><label>Persona que incorpora<input id="f-added"></label><label class="span-2">Temáticas (separadas por comas)<input id="f-topics"></label><label class="span-2">Valoración documental<textarea id="f-assessment" rows="2"></textarea></label><label class="span-2">Relación con el proyecto<textarea id="f-relation" rows="2"></textarea></label><label class="span-2">Estado de derechos<textarea id="f-rights" rows="2"></textarea></label><label class="span-2">Notas de comprobación<textarea id="f-notes" rows="2"></textarea></label></div><div class="form-actions"><button type="button" class="outline-btn" data-close>Cancelar</button><button type="submit" class="primary-btn">Guardar fuente</button></div></form></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

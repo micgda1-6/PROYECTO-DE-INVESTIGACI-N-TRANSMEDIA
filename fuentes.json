@@ -1,0 +1,1738 @@
+{
+  "project": {
+    "name": "MICGD RESEARCH",
+    "subtitle": "Observatorio de Comunicación Política e Inteligencia Artificial",
+    "team": "A1-6",
+    "institution": "Universidad de Granada",
+    "academic_year": "2026–2027",
+    "research_question": "¿Cómo se relaciona la exposición a contenidos políticos generados o manipulados mediante inteligencia artificial en redes sociales durante la campaña electoral del 29N con la percepción de credibilidad de los votantes?",
+    "description": "Herramienta local de gestión documental para localizar, registrar, clasificar, evaluar y consultar fuentes sobre IA, algoritmos, deepfakes y comunicación política."
+  },
+  "criteria": [
+    "URL",
+    "Sitio web",
+    "Autoría",
+    "Vigencia",
+    "Finalidad",
+    "Rigor",
+    "Consistencia",
+    "Objetividad",
+    "Diseño",
+    "Relevancia",
+    "Suficiencia",
+    "Conclusión"
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "La IA como herramienta para combatir la desinformación. Planteamiento de un modelo enfocado en los bulos en un contexto electoral",
+      "authors": "Mercedes Herrero de la Fuente; Celia Sancho-Belinchón; Jorge Sedeño-López",
+      "date": "2025-07-01",
+      "year": 2025,
+      "url": "https://doi.org/10.31921/doxacom.n41a2840",
+      "type": "Artículo de monográfico",
+      "topics": [
+        "Inteligencia artificial",
+        "Desinformación electoral",
+        "Verificación"
+      ],
+      "assessment": "Escogido por su finalidad y su elaboración para prevenir sobre la materia específica de la desinformación de IA.",
+      "verification": "Publicado en una revista científica y revisado por pares ciegos",
+      "rights": "Creative Commons Atribución-NoComercial 4.0.",
+      "added_by": "Antonio José Castillo García",
+      "project_part": "Uso de la IA como herramienta para identificar y combatir la desinformación durante las Elecciones Generales de 2026. Detección y combate de la desinformación electoral mediante inteligencia artificial.",
+      "custom_fields": "Verificación automatizada de bulos y contenidos políticos.",
+      "relation": "Aporta un modelo de aplicación de IA para detectar noticias falsas en contextos electorales.",
+      "status": "Verificado",
+      "rating": "Alta",
+      "notes": "Datos bibliográficos transcritos de la ficha aportada; conviene comprobar título, fecha y licencia en la publicación original.",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "Inteligencia artificial",
+        "Desinformación electoral",
+        "Verificación",
+        "herramienta",
+        "combatir",
+        "desinformación.",
+        "planteamiento",
+        "modelo",
+        "enfocado",
+        "contexto",
+        "electoral"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Manipulación de la imagen política mediante deepfakes: riesgos de la inteligencia artificial en procesos electorales de Ecuador y España, 2022-2025",
+      "authors": "Bryan Aníbal Vera Ruíz; Leonardo Sebastián Harnisth Sigcho; Margarita Rosa Cabrera Cevallos",
+      "date": "2025-12-31",
+      "year": 2025,
+      "url": "https://revistajusticias.uotavalo.edu.ec/index.php/revista/article/view/129",
+      "type": "Artículo de revista científica",
+      "topics": [
+        "Deepfakes políticos",
+        "Elecciones",
+        "Manipulación audiovisual"
+      ],
+      "assessment": "Escogido por su vigencia, fechado posteriormente a las últimas Elecciones Generales de 2023.",
+      "verification": "Publicado. Revisado por pares",
+      "rights": "Reconocimiento-NoComercial-CompartirIgual 4.0 Internacional",
+      "added_by": "Antonio José Castillo García",
+      "project_part": "Análisis de los riesgos de los deepfakes y la manipulación de imágenes políticas en los procesos electorales de España, prestando atención a sus consecuencias sobre la desinformación y la opinión pública.",
+      "custom_fields": "Identificación de técnicas de manipulación audiovisual mediante IA y evaluación de su posible influencia en la percepción de los candidatos y las decisiones de los votantes.",
+      "relation": "Relaciona deepfakes, procesos electorales y opinión pública.",
+      "status": "Verificado",
+      "rating": "Alta",
+      "notes": "Comprobar fecha exacta de publicación y datos de autoría en la página de la revista.",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "Deepfakes políticos",
+        "Elecciones",
+        "Manipulación audiovisual",
+        "manipulación",
+        "imagen",
+        "política",
+        "mediante",
+        "deepfakes",
+        "riesgos",
+        "inteligencia",
+        "artificial"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Los usos de imágenes generadas con IA en la política española: entre la creatividad y la manipulación",
+      "authors": "Alfredo Rojas-Calderón",
+      "date": "2024-12-16",
+      "year": 2024,
+      "url": "https://doi.org/10.29105/rcp.v6i1.60",
+      "type": "Artículo de investigación",
+      "topics": [
+        "Imágenes sintéticas",
+        "Política española",
+        "Inteligencia artificial"
+      ],
+      "assessment": "Escogido por su relevancia y enfoque práctico sobre la imagen y su capacidad expresiva e influyente en los medios de comunicación.",
+      "verification": "Publicado en una revista científica y revisado por pares ciegos",
+      "rights": "Creative Commons Atribución 4.0 Internacional",
+      "added_by": "Antonio José Castillo García",
+      "project_part": "Análisis del uso de imágenes generadas mediante inteligencia artificial en la comunicación política española y de sus posibilidades como herramienta de creación o manipulación durante las campañas electorales.",
+      "custom_fields": "Estudio de imágenes políticas sintéticas, diferenciando sus usos creativos e informativos de aquellos destinados a generar desinformación o alterar la percepción pública.",
+      "relation": "Examina imágenes generadas con IA en la política española.",
+      "status": "Verificado",
+      "rating": "Alta",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "Imágenes sintéticas",
+        "Política española",
+        "Inteligencia artificial",
+        "imágenes",
+        "generadas",
+        "política",
+        "española",
+        "creatividad",
+        "manipulación"
+      ],
+      "notes": ""
+    },
+    {
+      "id": 4,
+      "title": "Inteligencia artificial, elecciones, medios y desinformación",
+      "authors": "Carlos Hernández-Echevarría",
+      "date": "2024",
+      "year": 2024,
+      "url": "https://www.cuadernosdeperiodistas.com/wp-content/uploads/sites/2/2024/08/61_68-Carlos-Hernandez.pdf",
+      "type": "Artículo de divulgación periodística",
+      "topics": [
+        "Elecciones",
+        "Desinformación",
+        "Credibilidad"
+      ],
+      "assessment": "Fuente pertinente para analizar la credibilidad de los deepfakes y la percepción de los contenidos audiovisuales manipulados.",
+      "verification": "Verificado (según ficha aportada; pendiente de revisión independiente)",
+      "rights": "Sujeto a derechos de autor",
+      "added_by": "Michela Devecchi",
+      "project_part": "Las Elecciones Generales a través de los deepfakes.",
+      "custom_fields": "Estudio de la credibilidad de los contenidos audiovisuales generados o manipulados mediante IA y de su capacidad para influir en la opinión pública.",
+      "relation": "Aporta contexto periodístico sobre IA, elecciones y desinformación.",
+      "status": "Pendiente de comprobación",
+      "rating": "Media",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "Elecciones",
+        "Desinformación",
+        "Credibilidad",
+        "inteligencia",
+        "artificial",
+        "elecciones",
+        "medios",
+        "desinformación"
+      ],
+      "notes": ""
+    },
+    {
+      "id": 5,
+      "title": "Artificial intelligence, disinformation and media literacy proposals around deepfakes",
+      "authors": "Miriam Garriga; Raquel Ruiz-Incertis; Raúl Magallón Rosa",
+      "date": "2024-02-13",
+      "year": 2024,
+      "url": "https://obs.obercom.pt/index.php/obs/article/view/2445/188188321",
+      "type": "Artículo científico",
+      "topics": [
+        "Deepfakes políticos",
+        "Alfabetización mediática",
+        "Desinformación"
+      ],
+      "assessment": "Fuente pertinente para analizar la relación entre inteligencia artificial, desinformación y deepfakes.",
+      "verification": "Verificado (según ficha aportada; pendiente de revisión independiente)",
+      "rights": "Creative Commons Attribution 4.0 International License (CC BY 4.0)",
+      "added_by": "Michela Devecchi",
+      "project_part": "Contribuye al desarrollo del marco teórico sobre la desinformación digital y los deepfakes.",
+      "custom_fields": "—",
+      "relation": "Incluye análisis sobre deepfakes y alfabetización mediática.",
+      "status": "Pendiente de comprobación",
+      "rating": "Alta",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "Deepfakes políticos",
+        "Alfabetización mediática",
+        "Desinformación",
+        "artificial",
+        "intelligence",
+        "disinformation",
+        "literacy",
+        "proposals",
+        "around",
+        "deepfakes"
+      ],
+      "notes": ""
+    },
+    {
+      "id": 6,
+      "title": "Truth Distorted: AI’s Role in Misinformation and Disinformation",
+      "authors": "Ariji Goswami",
+      "date": "2026",
+      "year": 2026,
+      "url": "https://www.scopus.com/pages/publications/105054625015?origin=resultslist",
+      "type": "Artículo científico",
+      "topics": [
+        "Inteligencia artificial",
+        "Desinformación"
+      ],
+      "assessment": "Relevancia para la investigación del tema (valoración original pendiente de concretar).",
+      "verification": "Verificado (según ficha aportada; pendiente de comprobación)",
+      "rights": "Licencia CC (dato pendiente de identificar)",
+      "added_by": "Diego Padrón Roque",
+      "project_part": "Profundizar sobre el aspecto de la desinformación causada por la IA.",
+      "custom_fields": "Identificación de los mecanismos mediante los que la IA puede facilitar la propagación de bulos y contenidos engañosos durante una campaña electoral.",
+      "relation": "Aporta contexto sobre desinformación generada o amplificada por IA.",
+      "status": "Pendiente de comprobación",
+      "rating": "Media",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "Inteligencia artificial",
+        "Desinformación",
+        "distorted",
+        "misinformation",
+        "disinformation"
+      ],
+      "notes": ""
+    },
+    {
+      "id": 7,
+      "title": "Generative AI Usage by Individuals During the 2024 U.S. Presidential Election: Symmetrical and Asymmetrical Analysis",
+      "authors": "Wanli Liu; Xuequn Wang; Yibai Li",
+      "date": "2026",
+      "year": 2026,
+      "url": "https://www.scopus.com/pages/publications/105020204160?origin=resultslist",
+      "type": "Artículo de investigación",
+      "topics": [
+        "IA generativa",
+        "Elecciones",
+        "Audiencias"
+      ],
+      "assessment": "La vigencia es su principal fortaleza (valoración original).",
+      "verification": "Verificado (según ficha aportada; pendiente de comprobación)",
+      "rights": "Licencia CC (dato pendiente de identificar)",
+      "added_by": "Diego Padrón Roque",
+      "project_part": "Comparación con otros usos de deepfakes en elecciones anteriores.",
+      "custom_fields": "Comparación de los usos de la IA generativa por parte de los votantes y análisis de su posible influencia en la búsqueda de información y la formación de opiniones políticas.",
+      "relation": "Puede aportar comparación internacional, aunque estudia las elecciones estadounidenses.",
+      "status": "Pendiente de comprobación",
+      "rating": "Media",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "IA generativa",
+        "Elecciones",
+        "Audiencias",
+        "generative",
+        "individuals",
+        "during",
+        "presidential",
+        "election",
+        "symmetrical",
+        "asymmetrical",
+        "analysis"
+      ],
+      "notes": ""
+    },
+    {
+      "id": 8,
+      "title": "Embedded Political Disinformation: A seven-dimension framework in the Generative AI Era",
+      "authors": "Andreu Casero-Ripollés",
+      "date": "2026",
+      "year": 2026,
+      "url": "https://www.scopus.com/pages/publications/105049498993?origin=resultslist",
+      "type": "Artículo científico",
+      "topics": [
+        "Desinformación política",
+        "IA generativa",
+        "Marco teórico"
+      ],
+      "assessment": "Contextualiza la desinformación política en la era de la IA generativa y sus riesgos para los procesos electorales.",
+      "verification": "Verificado (según ficha aportada; pendiente de comprobación)",
+      "rights": "Acceso abierto (según ficha aportada; comprobar)",
+      "added_by": "Diego Padrón Roque",
+      "project_part": "Ampliar el conocimiento sobre la desinformación política a través de la IA.",
+      "custom_fields": "—",
+      "relation": "Marco conceptual sobre desinformación política.",
+      "status": "Pendiente de comprobación",
+      "rating": "Alta",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "Desinformación política",
+        "IA generativa",
+        "Marco teórico",
+        "embedded",
+        "political",
+        "disinformation",
+        "seven-dimension",
+        "framework",
+        "generative"
+      ],
+      "notes": ""
+    },
+    {
+      "id": 9,
+      "title": "Inteligencia Artificial, ética y Comunicación: El Factor Humano en la Era de la Mediación Algorítmica",
+      "authors": "Patricia Ventura Pocino",
+      "date": "2024-11-15",
+      "year": 2024,
+      "url": "https://www.proquest.com/docview/3133067786/$N?accountid=14542&sourcetype=Books",
+      "type": "Libro",
+      "topics": [
+        "Ética",
+        "Algoritmos",
+        "Comunicación"
+      ],
+      "assessment": "Relevancia para la investigación del tema (valoración original pendiente de concretar).",
+      "verification": "Verificado (según ficha aportada; pendiente de comprobación)",
+      "rights": "Acceso abierto (dato pendiente de comprobación)",
+      "added_by": "Iker Mateo",
+      "project_part": "Conocimiento sobre la IA y su funcionamiento algorítmico.",
+      "custom_fields": "—",
+      "relation": "Contextualiza la mediación algorítmica y sus implicaciones comunicativas.",
+      "status": "Pendiente de comprobación",
+      "rating": "Media",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "Ética",
+        "Algoritmos",
+        "Comunicación",
+        "inteligencia",
+        "artificial",
+        "comunicación",
+        "factor",
+        "humano",
+        "mediación",
+        "algorítmica"
+      ],
+      "notes": ""
+    },
+    {
+      "id": 10,
+      "title": "Homo o Cyborg Politicus: Nueva e-Política. Evolución de las Tecno-democracias en la Cuarta Revolución",
+      "authors": "Ilia Galán Díez",
+      "date": "2018-04-20",
+      "year": 2018,
+      "url": "https://www.proquest.com/legacydocview/EBC/6514457?accountid=14542",
+      "type": "Libro",
+      "topics": [
+        "Política digital",
+        "Tecnopolítica",
+        "Democracia"
+      ],
+      "assessment": "Relevancia para la investigación del tema (valoración original pendiente de concretar).",
+      "verification": "Verificado (según ficha aportada; pendiente de comprobación)",
+      "rights": "Acceso abierto (dato pendiente de comprobación)",
+      "added_by": "Iker Mateo",
+      "project_part": "Funcionamiento de la nueva política y sus actores más relevantes.",
+      "custom_fields": "—",
+      "relation": "Contexto general de política y democracia digital.",
+      "status": "Pendiente de comprobación",
+      "rating": "Media",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "Política digital",
+        "Tecnopolítica",
+        "Democracia",
+        "cyborg",
+        "politicus",
+        "e-política.",
+        "evolución",
+        "tecno-democracias",
+        "cuarta",
+        "revolución"
+      ],
+      "notes": ""
+    },
+    {
+      "id": 11,
+      "title": "Inteligencia Artificial y Discriminación: Evaluación de la Idoneidad de los Estándares Constitucionales de Igualdad y No Discriminación Frente a los Impactos de la Inteligencia Artificial",
+      "authors": "Mariana Sánchez Caparrós",
+      "date": "2025-06-26",
+      "year": 2025,
+      "url": "https://www.proquest.com/legacydocview/EBC/32235289?accountid=14542",
+      "type": "Libro",
+      "topics": [
+        "Ética",
+        "Derechos",
+        "Inteligencia artificial"
+      ],
+      "assessment": "Relevancia para la investigación del tema (valoración original pendiente de concretar).",
+      "verification": "Verificado (según ficha aportada; pendiente de comprobación)",
+      "rights": "Acceso abierto (dato pendiente de comprobación)",
+      "added_by": "Iker Mateo",
+      "project_part": "Funcionamiento de la IA con los usuarios (votantes).",
+      "custom_fields": "—",
+      "relation": "Aporta perspectiva jurídica sobre impactos de la IA.",
+      "status": "Pendiente de comprobación",
+      "rating": "Media",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "Ética",
+        "Derechos",
+        "Inteligencia artificial",
+        "inteligencia",
+        "artificial",
+        "discriminación",
+        "evaluación",
+        "idoneidad",
+        "estándares",
+        "constitucionales",
+        "igualdad"
+      ],
+      "notes": ""
+    },
+    {
+      "id": 12,
+      "title": "Gestión de riesgos de la inteligencia artificial en España",
+      "authors": "Observatorio de Riesgos Catastróficos Globales",
+      "date": "2023-06",
+      "year": 2023,
+      "url": "https://www.scribd.com/document/658005229/Gestion-de-Riesgos-de-IA#google_vignette",
+      "type": "Informe de análisis",
+      "topics": [
+        "España",
+        "Riesgos de IA",
+        "Política pública"
+      ],
+      "assessment": "Consistencia y objetividad (valoración original).",
+      "verification": "Verificado (según ficha aportada; revisar documento original)",
+      "rights": "Acceso abierto / All Rights Reserved (situación contradictoria que requiere comprobación)",
+      "added_by": "Vania Martínez",
+      "project_part": "Analizar la automatización de procesos críticos de decisión y gestión en España en ámbitos electorales.",
+      "custom_fields": "Casos específicos de España y Europa.",
+      "relation": "Contextualiza los riesgos de IA en España.",
+      "status": "Requiere revisión",
+      "rating": "Media",
+      "notes": "La ficha original presenta una posible contradicción en la situación de derechos. Revisar antes de reutilizar.",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "España",
+        "Riesgos de IA",
+        "Política pública",
+        "gestión",
+        "riesgos",
+        "inteligencia",
+        "artificial",
+        "españa"
+      ]
+    },
+    {
+      "id": 13,
+      "title": "De la talla única al traje a medida: el microtargeting político para influir en las elecciones",
+      "authors": "Selena Cebrián Beltrán",
+      "date": "2024",
+      "year": 2024,
+      "url": "https://www.scribd.com/document/851073351/CEBRIAN-BELTRAN-S-De-la-talla-unica-al-traje-a-medida-el-microtargeting-politico-para-influir-en-las-elecciones#google_vignette",
+      "type": "Artículo de investigación",
+      "topics": [
+        "Microtargeting",
+        "Elecciones",
+        "Publicidad política"
+      ],
+      "assessment": "Relevancia y suficiencia (valoración original).",
+      "verification": "Verificado (según ficha aportada; revisar publicación original)",
+      "rights": "Acceso abierto / All Rights Reserved (situación por comprobar)",
+      "added_by": "Vania Martínez",
+      "project_part": "Contextualizar la situación de España en el trabajo.",
+      "custom_fields": "Casos específicos de España y Europa.",
+      "relation": "Explica el microtargeting político y su posible papel en campañas electorales.",
+      "status": "Requiere revisión",
+      "rating": "Media",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "Microtargeting",
+        "Elecciones",
+        "Publicidad política",
+        "medida",
+        "microtargeting",
+        "político",
+        "influir",
+        "elecciones"
+      ],
+      "notes": ""
+    },
+    {
+      "id": 14,
+      "title": "Inteligencia Artificial para la gestión electoral: potencialidades, buenas prácticas y experiencias aplicadas para organismos de gestión, administración y control electoral",
+      "authors": "Observatorio Político Electoral de Argentina",
+      "date": "2026",
+      "year": 2026,
+      "url": "https://www.scribd.com/document/1073422315/Ia-y-Gestion-Electoral#google_vignette",
+      "type": "Informe técnico-institucional y comparado",
+      "topics": [
+        "Gestión electoral",
+        "IA",
+        "Instituciones"
+      ],
+      "assessment": "Vigencia (valoración original).",
+      "verification": "Verificado (según ficha aportada; revisar documento original)",
+      "rights": "Acceso abierto (dato pendiente de comprobación)",
+      "added_by": "Vania Martínez",
+      "project_part": "Sitúa el tema de investigación en un contexto institucional.",
+      "custom_fields": "Recoge información sobre inteligencia artificial.",
+      "relation": "Contexto institucional sobre aplicaciones de IA en gestión electoral.",
+      "status": "Pendiente de comprobación",
+      "rating": "Media",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "Gestión electoral",
+        "IA",
+        "Instituciones",
+        "inteligencia",
+        "artificial",
+        "gestión",
+        "electoral",
+        "potencialidades",
+        "buenas",
+        "prácticas",
+        "experiencias"
+      ],
+      "notes": ""
+    },
+    {
+      "id": 15,
+      "title": "TikTok y comunicación política: pautas de interacción e índice de engagement de candidatos y partidos en campaña electoral",
+      "authors": "Julen Orbegozo Terradillos; Ainara Larrondo Ureta; Jordi Morales i Gras",
+      "date": "2025",
+      "year": 2025,
+      "url": "https://doi.org/10.4185/rlcs-2025-2323",
+      "type": "Artículo de revista científica",
+      "topics": [
+        "TikTok",
+        "Comunicación política",
+        "Algoritmos"
+      ],
+      "assessment": "Pertinente y actual. Publicado en revista científica y revisado por pares. Útil para analizar interacción y engagement, sin interpretar estos indicadores como prueba directa de efectos sobre la credibilidad.",
+      "verification": "Publicado. Revisado por pares",
+      "rights": "Acceso abierto",
+      "added_by": "Alberto Valadés Ruiz",
+      "project_part": "Analiza las pautas de interacción y el rendimiento algorítmico (engagement) de candidatos y partidos en TikTok durante campañas electorales en España.",
+      "custom_fields": "—",
+      "relation": "Relevante para el análisis de plataformas y comunicación política.",
+      "status": "Verificado",
+      "rating": "Alta",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "TikTok",
+        "Comunicación política",
+        "Algoritmos",
+        "tiktok",
+        "comunicación",
+        "política",
+        "pautas",
+        "interacción",
+        "índice",
+        "engagement",
+        "candidatos"
+      ],
+      "notes": ""
+    },
+    {
+      "id": 16,
+      "title": "Desinformación, fraude y repetición electoral",
+      "authors": "Artemi Rallo Lombarte",
+      "date": "2025",
+      "year": 2025,
+      "url": "https://doi.org/10.5944/rdp.124.2025.46883",
+      "type": "Artículo de revista científica",
+      "topics": [
+        "Desinformación electoral",
+        "Derecho",
+        "Elecciones"
+      ],
+      "assessment": "Relevante, rigurosa y actual.",
+      "verification": "Publicado. Revisado por pares",
+      "rights": "Acceso abierto",
+      "added_by": "Alberto Valadés Ruiz",
+      "project_part": "Examina el impacto jurídico y democrático del uso indebido de algoritmos de redes sociales y de la IA en procesos electorales.",
+      "custom_fields": "—",
+      "relation": "Aporta perspectiva jurídica sobre integridad electoral.",
+      "status": "Verificado",
+      "rating": "Alta",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "Desinformación electoral",
+        "Derecho",
+        "Elecciones",
+        "desinformación",
+        "fraude",
+        "repetición",
+        "electoral"
+      ],
+      "notes": ""
+    },
+    {
+      "id": 17,
+      "title": "Aplicación de herramientas de IA como metodología para el análisis de la toxicidad en redes sociales: Estudio de caso de la política española en Twitter",
+      "authors": "Uxía Carral; Carlos Elías",
+      "date": "2024",
+      "year": 2024,
+      "url": "https://doi.org/10.4185/rlcs-2024-2205",
+      "type": "Artículo de revista científica",
+      "topics": [
+        "Twitter",
+        "Toxicidad",
+        "Política española"
+      ],
+      "assessment": "Pertinente, relevante y actual.",
+      "verification": "Publicado. Revisado por pares",
+      "rights": "Acceso abierto",
+      "added_by": "Alberto Valadés Ruiz",
+      "project_part": "Metodología basada en IA para medir toxicidad y actividad automatizada (bots) en el debate político español en redes.",
+      "custom_fields": "—",
+      "relation": "Aporta metodología para estudiar el debate político en redes.",
+      "status": "Verificado",
+      "rating": "Alta",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "Twitter",
+        "Toxicidad",
+        "Política española",
+        "aplicación",
+        "herramientas",
+        "metodología",
+        "análisis",
+        "toxicidad",
+        "sociales",
+        "estudio",
+        "política"
+      ],
+      "notes": ""
+    },
+    {
+      "id": 18,
+      "title": "Comunicación política y sesgos de la inteligencia artificial en España",
+      "authors": "A. Román-San-Miguel; M. Sánchez-Hunt",
+      "date": "2025",
+      "year": 2025,
+      "url": "https://dialnet.unirioja.es/servlet/articulo?codigo=10438598",
+      "type": "Capítulo de libro académico",
+      "topics": [
+        "Comunicación política",
+        "Sesgos algorítmicos",
+        "España"
+      ],
+      "assessment": "Relevante, rigurosa y actual; texto académico.",
+      "verification": "Publicado en un libro de Tirant Humanidades (según ficha aportada)",
+      "rights": "Acceso abierto (dato pendiente de comprobación)",
+      "added_by": "Patrycja Szwed",
+      "project_part": "Analizar cómo la IA puede influir en la comunicación política en España y qué sesgos pueden aparecer.",
+      "custom_fields": "Útil para estudiar sesgos en mensajes políticos y su posible influencia en la opinión pública.",
+      "relation": "Contextualiza sesgos de IA en comunicación política española.",
+      "status": "Pendiente de comprobación",
+      "rating": "Alta",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "Comunicación política",
+        "Sesgos algorítmicos",
+        "España",
+        "comunicación",
+        "política",
+        "sesgos",
+        "inteligencia",
+        "artificial",
+        "españa"
+      ],
+      "notes": ""
+    },
+    {
+      "id": 19,
+      "title": "Digitalización, política e inteligencia artificial: revisión sistematizada de la producción científica",
+      "authors": "S. Pérez-Seijo; Á. Vizoso",
+      "date": "2024",
+      "year": 2024,
+      "url": "https://doi.org/10.56151/maspoderlocal.219",
+      "type": "Artículo de investigación",
+      "topics": [
+        "Revisión bibliográfica",
+        "Política digital",
+        "Inteligencia artificial"
+      ],
+      "assessment": "Relevante; revisión sistematizada de literatura científica.",
+      "verification": "Publicado y sometido a revisión externa por pares (doble ciego)",
+      "rights": "Acceso abierto",
+      "added_by": "Patrycja Szwed",
+      "project_part": "Ofrece una revisión sistematizada de la producción científica sobre digitalización, política e IA.",
+      "custom_fields": "Contextualiza las principales tendencias de investigación y sitúa el tema en los estudios actuales.",
+      "relation": "Fuente de contexto y estado de la cuestión.",
+      "status": "Verificado",
+      "rating": "Alta",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "Revisión bibliográfica",
+        "Política digital",
+        "Inteligencia artificial",
+        "digitalización",
+        "política",
+        "inteligencia",
+        "artificial",
+        "revisión",
+        "sistematizada",
+        "producción",
+        "científica"
+      ],
+      "notes": ""
+    },
+    {
+      "id": 20,
+      "title": "Inteligencia artificial y big data: nuevos paradigmas de la Comunicación Política y la Gobernanza Digital",
+      "authors": "D. J. De la Garza Montemayor; C. Gómez Díaz de León",
+      "date": "2024",
+      "year": 2024,
+      "url": "https://doi.org/10.56151/maspoderlocal.214",
+      "type": "Artículo de revista académica",
+      "topics": [
+        "Big data",
+        "Comunicación política",
+        "Gobernanza digital"
+      ],
+      "assessment": "Relevante, aunque de carácter más general y no centrado exclusivamente en España.",
+      "verification": "Publicado en la revista Más Poder Local",
+      "rights": "Acceso abierto (texto completo disponible, según ficha)",
+      "added_by": "Patrycja Szwed",
+      "project_part": "Analiza cómo la IA y el big data están transformando la comunicación política y la gobernanza digital.",
+      "custom_fields": "Útil para estudiar el papel de los datos y las nuevas tecnologías en las estrategias de comunicación política.",
+      "relation": "Marco general sobre IA, big data y comunicación política.",
+      "status": "Pendiente de comprobación",
+      "rating": "Media",
+      "evaluation": {
+        "URL": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Sitio web": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Autoría": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Vigencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Finalidad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Rigor": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Consistencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Objetividad": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Diseño": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Relevancia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Suficiencia": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        },
+        "Conclusión": {
+          "value": "Pendiente de evaluación individual",
+          "status": "Pendiente"
+        }
+      },
+      "keywords": [
+        "Big data",
+        "Comunicación política",
+        "Gobernanza digital",
+        "inteligencia",
+        "artificial",
+        "nuevos",
+        "paradigmas",
+        "comunicación",
+        "política",
+        "gobernanza",
+        "digital"
+      ],
+      "notes": ""
+    }
+  ]
+}
